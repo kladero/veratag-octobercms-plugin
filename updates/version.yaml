@@ -1,0 +1,3 @@
+1.0.0:
+    - 'Create vera[tag] per-site storage'
+    - create_veratag_tables.php

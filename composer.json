@@ -1,0 +1,43 @@
+{
+  "name": "kladero/veratag-october-plugin",
+  "description": "vera[tag] for October CMS: synchronizes verified content disclosures and serves them on qualifying frontend pages.",
+  "type": "october-plugin",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "october",
+    "october-cms",
+    "plugin",
+    "veratag",
+    "kladero",
+    "disclosure",
+    "transparency",
+    "content"
+  ],
+  "homepage": "https://vera-tag.com",
+  "authors": [
+    {
+      "name": "Kladero GmbH",
+      "homepage": "https://kladero.com",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/kladero/veratag-octobercms-plugin/issues",
+    "source": "https://github.com/kladero/veratag-octobercms-plugin"
+  },
+  "require": {
+    "php": ">=8.4.0 <8.5.0",
+    "ext-pdo": "*",
+    "ext-sodium": "*",
+    "composer/installers": "^2.0",
+    "october/rain": ">=4.4.14 <4.5.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Kladero\\VeraTag\\": "src/php/"
+    }
+  },
+  "extra": {
+    "installer-name": "veratag"
+  }
+}

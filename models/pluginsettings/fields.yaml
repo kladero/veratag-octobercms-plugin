@@ -1,0 +1,4 @@
+fields:
+    siteStates:
+        label: Scoped vera[tag] states
+        type: text
